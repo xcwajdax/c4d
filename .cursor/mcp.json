@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cinema4d": {
+      "command": "python",
+      "args": [
+        "c:/Users/barto/Documents/Vibe2026/c4d/cinema4d-mcp/main.py"
+      ],
+      "disabled": false
+    }
+  }
+}

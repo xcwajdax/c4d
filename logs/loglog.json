@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "source": "cinema4d",
+  "recorded_at": "2026-03-03T12:48:48Z",
+  "events": [
+    {
+      "type": "command",
+      "command": "create_camera",
+      "params": {
+        "name": "Camera"
+      },
+      "t": 0
+    },
+    {
+      "type": "command",
+      "command": "group_objects",
+      "params": {
+        "object_names": [
+          "Camera"
+        ],
+        "group_name": "Null"
+      },
+      "t": 1
+    },
+    {
+      "type": "command",
+      "command": "list_objects",
+      "params": {},
+      "t": 2
+    },
+    {
+      "type": "command",
+      "command": "set_keyframe",
+      "params": {
+        "object_name": "Null",
+        "property_name": "rotation",
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "frame": 0
+      },
+      "t": 3
+    },
+    {
+      "type": "command",
+      "command": "set_keyframe",
+      "params": {
+        "object_name": "Null",
+        "property_name": "rotation",
+        "value": [
+          360,
+          0,
+          0
+        ],
+        "frame": 300
+      },
+      "t": 4
+    }
+  ]
+}

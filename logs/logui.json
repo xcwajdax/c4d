@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "source": "cinema4d-ui",
+  "recorded_at": "2026-03-03T11:43:04Z",
+  "events": [
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "object": "Null",
+      "time": "2026-03-03T11:39:13Z",
+      "frame": 0,
+      "t": 0
+    },
+    {
+      "type": "selection",
+      "active": "Null",
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T11:39:13Z",
+      "frame": 0,
+      "t": 1
+    },
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "object": "Camera",
+      "time": "2026-03-03T11:39:18Z",
+      "frame": 0,
+      "t": 2
+    },
+    {
+      "type": "selection",
+      "active": "Camera",
+      "objects": [
+        "Camera"
+      ],
+      "time": "2026-03-03T11:39:18Z",
+      "frame": 0,
+      "t": 3
+    },
+    {
+      "type": "ui_command",
+      "action": "delete_object",
+      "object": "Camera",
+      "time": "2026-03-03T11:39:20Z",
+      "frame": 0,
+      "t": 4
+    },
+    {
+      "type": "selection",
+      "active": "Null",
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T11:39:22Z",
+      "frame": 0,
+      "t": 5
+    },
+    {
+      "type": "selection",
+      "active": null,
+      "objects": [],
+      "time": "2026-03-03T11:42:58Z",
+      "frame": 89,
+      "t": 6
+    },
+    {
+      "type": "selection",
+      "active": "Null",
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T11:42:58Z",
+      "frame": 89,
+      "t": 7
+    },
+    {
+      "type": "selection",
+      "active": "Camera",
+      "objects": [
+        "Camera"
+      ],
+      "time": "2026-03-03T11:42:59Z",
+      "frame": 89,
+      "t": 8
+    },
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "object": "Camera",
+      "time": "2026-03-03T11:42:59Z",
+      "frame": 89,
+      "t": 9
+    },
+    {
+      "type": "ui_command",
+      "action": "delete_object",
+      "object": "Camera",
+      "time": "2026-03-03T11:43:00Z",
+      "frame": 89,
+      "t": 10
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "source": "cinema4d-ui",
+  "recorded_at": "2026-03-03T13:02:41Z",
+  "scene_name": "Untitled 4",
+  "fps": 30,
+  "events": [
+    {
+      "type": "time_change",
+      "old_frame": 149,
+      "new_frame": 0,
+      "play_state": "stopped",
+      "time": "2026-03-03T13:02:14Z",
+      "t": 0
+    },
+    {
+      "type": "ui_command",
+      "action": "delete_object",
+      "guid": "-7497160395735063826",
+      "object_name": "Null",
+      "time": "2026-03-03T13:02:14Z",
+      "frame": 0,
+      "details": {},
+      "t": 1
+    },
+    {
+      "type": "ui_command",
+      "action": "delete_object",
+      "guid": "-3059218247782347765",
+      "object_name": "Camera",
+      "time": "2026-03-03T13:02:14Z",
+      "frame": 0,
+      "details": {},
+      "t": 2
+    },
+    {
+      "type": "selection",
+      "active_guid": null,
+      "active_name": null,
+      "active": null,
+      "guids": [],
+      "names": [],
+      "objects": [],
+      "time": "2026-03-03T13:02:14Z",
+      "frame": 0,
+      "t": 3
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_delete",
+      "object_guid": "-7497160395735063826",
+      "object_name": "",
+      "param": "rotation",
+      "frame": 0,
+      "time": "2026-03-03T13:02:14Z",
+      "t": 4
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_delete",
+      "object_guid": "-7497160395735063826",
+      "object_name": "",
+      "param": "rotation",
+      "frame": 300,
+      "time": "2026-03-03T13:02:14Z",
+      "t": 5
+    },
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "guid": "2106607910779137792",
+      "object_name": "Null",
+      "time": "2026-03-03T13:02:17Z",
+      "frame": 0,
+      "details": {
+        "type_id": 5140,
+        "parent_guid": null,
+        "index": 0
+      },
+      "t": 6
+    },
+    {
+      "type": "selection",
+      "active_guid": "2106607910779137792",
+      "active_name": "Null",
+      "active": "Null",
+      "guids": [
+        "2106607910779137792"
+      ],
+      "names": [
+        "Null"
+      ],
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T13:02:17Z",
+      "frame": 0,
+      "t": 7
+    },
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "guid": "-3517105162900346749",
+      "object_name": "Camera",
+      "time": "2026-03-03T13:02:19Z",
+      "frame": 0,
+      "details": {
+        "type_id": 5103,
+        "parent_guid": null,
+        "index": 0
+      },
+      "t": 8
+    },
+    {
+      "type": "ui_command",
+      "action": "reorder_siblings",
+      "guid": "2106607910779137792",
+      "object_name": "Null",
+      "time": "2026-03-03T13:02:19Z",
+      "frame": 0,
+      "details": {
+        "parent_guid": null,
+        "old_index": 0,
+        "new_index": 1
+      },
+      "t": 9
+    },
+    {
+      "type": "selection",
+      "active_guid": "-3517105162900346749",
+      "active_name": "Camera",
+      "active": "Camera",
+      "guids": [
+        "-3517105162900346749"
+      ],
+      "names": [
+        "Camera"
+      ],
+      "objects": [
+        "Camera"
+      ],
+      "time": "2026-03-03T13:02:19Z",
+      "frame": 0,
+      "t": 10
+    },
+    {
+      "type": "ui_command",
+      "action": "reorder_siblings",
+      "guid": "-3517105162900346749",
+      "object_name": "Camera",
+      "time": "2026-03-03T13:02:22Z",
+      "frame": 0,
+      "details": {
+        "parent_guid": null,
+        "old_index": 0,
+        "new_index": 1
+      },
+      "t": 11
+    },
+    {
+      "type": "ui_command",
+      "action": "reorder_siblings",
+      "guid": "2106607910779137792",
+      "object_name": "Null",
+      "time": "2026-03-03T13:02:22Z",
+      "frame": 0,
+      "details": {
+        "parent_guid": null,
+        "old_index": 1,
+        "new_index": 0
+      },
+      "t": 12
+    },
+    {
+      "type": "ui_command",
+      "action": "reparent_object",
+      "guid": "-3517105162900346749",
+      "object_name": "Camera",
+      "time": "2026-03-03T13:02:24Z",
+      "frame": 0,
+      "details": {
+        "old_parent_guid": null,
+        "new_parent_guid": "2106607910779137792"
+      },
+      "t": 13
+    },
+    {
+      "type": "selection",
+      "active_guid": "2106607910779137792",
+      "active_name": "Null",
+      "active": "Null",
+      "guids": [
+        "2106607910779137792"
+      ],
+      "names": [
+        "Null"
+      ],
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T13:02:24Z",
+      "frame": 0,
+      "t": 14
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_add",
+      "object_guid": "2106607910779137792",
+      "object_name": "Null",
+      "param": "rotation",
+      "frame": 0,
+      "time": "2026-03-03T13:02:27Z",
+      "t": 15
+    },
+    {
+      "type": "time_change",
+      "old_frame": 0,
+      "new_frame": 90,
+      "play_state": "playing",
+      "time": "2026-03-03T13:02:30Z",
+      "t": 16
+    },
+    {
+      "type": "param",
+      "object_guid": "2106607910779137792",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        6.283185307179586,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T13:02:35Z",
+      "frame": 90,
+      "t": 17
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_add",
+      "object_guid": "2106607910779137792",
+      "object_name": "Null",
+      "param": "rotation",
+      "frame": 90,
+      "time": "2026-03-03T13:02:35Z",
+      "t": 18
+    }
+  ]
+}

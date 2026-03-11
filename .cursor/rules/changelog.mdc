@@ -1,0 +1,60 @@
+---
+description: Zasady pisania changelogów (Keep a Changelog)
+globs: CHANGELOG.md
+alwaysApply: false
+---
+
+# Zasady pisania changelogów
+
+Changelog w tym projekcie trzyma format [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## Struktura pliku
+
+- **Nagłówek**: krótki opis, że zmiany są dokumentowane w tym pliku, oraz odniesienie do Keep a Changelog.
+- **Wersje**: od najnowszej do najstarszej. Każda wersja w bloku oddzielonym `---`.
+
+## Blok wersji
+
+```markdown
+## [X.Y.Z] – RRRR-MM-DD
+
+### Added | Changed | Deprecated | Removed | Fixed | Security
+
+(opcjonalnie: #### Nazwa grupy / feature)
+
+- **Nazwa elementu** – opis (można kilka linii).
+- Kolejny wpis.
+
+---
+```
+
+- **Wersja**: `[X.Y.Z]` (SemVer). Data w formacie `YYYY-MM-DD`.
+- **Sekcje**: używaj tylko tych z listy powyżej; kolejność w bloku: Added → Changed → Deprecated → Removed → Fixed → Security.
+- **Podsekcje**: `####` dla logicznych grup (np. „User action logging”, „Documentation”).
+- **Wpisy**: lista z `-`. Dla nazw funkcji/cech używaj **pogrubienia**; po myślniku krótki opis.
+
+## Konwencje
+
+1. **Język**: wpisy po angielsku (spójnie z kodem i docs).
+2. **Opis**: co się zmieniło z perspektywy użytkownika / developera, bez zbędnego żargonu.
+3. **Breaking changes**: zawsze w sekcji **Changed** lub **Removed**, z wyraźnym opisem (np. „Breaking: …”).
+4. **Stałe / config**: jeśli dodajesz nowe stałe pluginu, możesz dodać podsekcję „Plugin constants” z listą nazw i krótkim opisem.
+5. **Linki na końcu pliku**: dla każdej wersji `[X.Y.Z]: URL` (compare/diff do repozytorium), aby „Unreleased” i wersje były linkowalne.
+
+## Przykład wpisu
+
+```markdown
+### Added
+
+#### User action logging
+
+- **Scene snapshot with hierarchy** – pełny snapshot drzewa obiektów (guid, name, type_id, parent, index, visibility, transform); diff daje zdarzenia create/delete/reparent/reorder/rename/visibility.
+- **Selection by GUID** – zdarzenie `selection` zawiera `active_guid`, `guids[]`, `names[]` oraz pola kompatybilne wstecz.
+```
+
+## Czego unikać
+
+- Wpisów bez konkretnego opisu (np. tylko „Poprawki”).
+- Mieszania wielu niezależnych zmian w jednym punkcie.
+- Dat w innym formacie niż `YYYY-MM-DD`.
+- Nowych sekcji poza Added / Changed / Deprecated / Removed / Fixed / Security (można używać podsekcji `####` wewnątrz nich).

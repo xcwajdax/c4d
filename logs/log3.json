@@ -1,0 +1,1168 @@
+{
+  "version": 1,
+  "source": "cinema4d-ui",
+  "recorded_at": "2026-03-03T12:58:41Z",
+  "scene_name": "Untitled 3",
+  "fps": 30,
+  "events": [
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "guid": "-7497160395735063826",
+      "object_name": "Null",
+      "time": "2026-03-03T12:38:35Z",
+      "frame": 0,
+      "details": {
+        "type_id": 5140,
+        "parent_guid": null,
+        "index": 0
+      },
+      "t": 0
+    },
+    {
+      "type": "selection",
+      "active_guid": "-7497160395735063826",
+      "active_name": "Null",
+      "active": "Null",
+      "guids": [
+        "-7497160395735063826"
+      ],
+      "names": [
+        "Null"
+      ],
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T12:38:35Z",
+      "frame": 0,
+      "t": 1
+    },
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "guid": "-3059218247782347765",
+      "object_name": "Camera",
+      "time": "2026-03-03T12:38:39Z",
+      "frame": 0,
+      "details": {
+        "type_id": 5103,
+        "parent_guid": null,
+        "index": 0
+      },
+      "t": 2
+    },
+    {
+      "type": "ui_command",
+      "action": "reorder_siblings",
+      "guid": "-7497160395735063826",
+      "object_name": "Null",
+      "time": "2026-03-03T12:38:39Z",
+      "frame": 0,
+      "details": {
+        "parent_guid": null,
+        "old_index": 0,
+        "new_index": 1
+      },
+      "t": 3
+    },
+    {
+      "type": "selection",
+      "active_guid": "-3059218247782347765",
+      "active_name": "Camera",
+      "active": "Camera",
+      "guids": [
+        "-3059218247782347765"
+      ],
+      "names": [
+        "Camera"
+      ],
+      "objects": [
+        "Camera"
+      ],
+      "time": "2026-03-03T12:38:39Z",
+      "frame": 0,
+      "t": 4
+    },
+    {
+      "type": "ui_command",
+      "action": "reorder_siblings",
+      "guid": "-7497160395735063826",
+      "object_name": "Null",
+      "time": "2026-03-03T12:38:41Z",
+      "frame": 0,
+      "details": {
+        "parent_guid": null,
+        "old_index": 1,
+        "new_index": 0
+      },
+      "t": 5
+    },
+    {
+      "type": "ui_command",
+      "action": "reparent_object",
+      "guid": "-3059218247782347765",
+      "object_name": "Camera",
+      "time": "2026-03-03T12:38:41Z",
+      "frame": 0,
+      "details": {
+        "old_parent_guid": null,
+        "new_parent_guid": "-7497160395735063826"
+      },
+      "t": 6
+    },
+    {
+      "type": "selection",
+      "active_guid": "-7497160395735063826",
+      "active_name": "Null",
+      "active": "Null",
+      "guids": [
+        "-7497160395735063826"
+      ],
+      "names": [
+        "Null"
+      ],
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T12:38:44Z",
+      "frame": 0,
+      "t": 7
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_add",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "frame": 0,
+      "time": "2026-03-03T12:38:47Z",
+      "t": 8
+    },
+    {
+      "type": "time_change",
+      "old_frame": 0,
+      "new_frame": 300,
+      "play_state": "playing",
+      "time": "2026-03-03T12:38:53Z",
+      "t": 9
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        6.283185307179586,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:38:56Z",
+      "frame": 300,
+      "t": 10
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_add",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "frame": 300,
+      "time": "2026-03-03T12:38:58Z",
+      "t": 11
+    },
+    {
+      "type": "time_change",
+      "old_frame": 300,
+      "new_frame": 0,
+      "play_state": "stopped",
+      "time": "2026-03-03T12:39:00Z",
+      "t": 12
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        6.283185307179586,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:00Z",
+      "frame": 0,
+      "t": 13
+    },
+    {
+      "type": "time_change",
+      "old_frame": 0,
+      "new_frame": 1,
+      "play_state": "playing",
+      "time": "2026-03-03T12:39:01Z",
+      "t": 14
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.020943951023931952,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:01Z",
+      "frame": 1,
+      "t": 15
+    },
+    {
+      "type": "time_change",
+      "old_frame": 1,
+      "new_frame": 5,
+      "play_state": "playing",
+      "time": "2026-03-03T12:39:02Z",
+      "t": 16
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.020943951023931952,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.10471975511965977,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:02Z",
+      "frame": 5,
+      "t": 17
+    },
+    {
+      "type": "time_change",
+      "old_frame": 5,
+      "new_frame": 18,
+      "play_state": "playing",
+      "time": "2026-03-03T12:39:02Z",
+      "t": 18
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.10471975511965977,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.37699111843077515,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:02Z",
+      "frame": 18,
+      "t": 19
+    },
+    {
+      "type": "time_change",
+      "old_frame": 18,
+      "new_frame": 30,
+      "play_state": "playing",
+      "time": "2026-03-03T12:39:02Z",
+      "t": 20
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.37699111843077515,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.6283185307179586,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:02Z",
+      "frame": 30,
+      "t": 21
+    },
+    {
+      "type": "time_change",
+      "old_frame": 30,
+      "new_frame": 42,
+      "play_state": "playing",
+      "time": "2026-03-03T12:39:03Z",
+      "t": 22
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.6283185307179586,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.879645943005142,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:03Z",
+      "frame": 42,
+      "t": 23
+    },
+    {
+      "type": "time_change",
+      "old_frame": 42,
+      "new_frame": 54,
+      "play_state": "playing",
+      "time": "2026-03-03T12:39:03Z",
+      "t": 24
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        0.879645943005142,
+        0.0,
+        0.0
+      ],
+      "new": [
+        1.1309733552923256,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:03Z",
+      "frame": 54,
+      "t": 25
+    },
+    {
+      "type": "time_change",
+      "old_frame": 54,
+      "new_frame": 61,
+      "play_state": "playing",
+      "time": "2026-03-03T12:39:04Z",
+      "t": 26
+    },
+    {
+      "type": "param",
+      "object_guid": "-7497160395735063826",
+      "object_name": "Null",
+      "param": "rotation",
+      "old": [
+        1.1309733552923256,
+        0.0,
+        0.0
+      ],
+      "new": [
+        1.277581012459849,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:39:04Z",
+      "frame": 61,
+      "t": 27
+    },
+    {
+      "type": "time_change",
+      "old_frame": 61,
+      "new_frame": 0,
+      "play_state": "stopped",
+      "time": "2026-03-03T12:43:14Z",
+      "t": 28
+    },
+    {
+      "type": "ui_command",
+      "action": "delete_object",
+      "guid": "-7497160395735063826",
+      "object_name": "Null",
+      "time": "2026-03-03T12:43:14Z",
+      "frame": 0,
+      "details": {},
+      "t": 29
+    },
+    {
+      "type": "ui_command",
+      "action": "delete_object",
+      "guid": "-3059218247782347765",
+      "object_name": "Camera",
+      "time": "2026-03-03T12:43:14Z",
+      "frame": 0,
+      "details": {},
+      "t": 30
+    },
+    {
+      "type": "selection",
+      "active_guid": null,
+      "active_name": null,
+      "active": null,
+      "guids": [],
+      "names": [],
+      "objects": [],
+      "time": "2026-03-03T12:43:14Z",
+      "frame": 0,
+      "t": 31
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_delete",
+      "object_guid": "-7497160395735063826",
+      "object_name": "",
+      "param": "rotation",
+      "frame": 0,
+      "time": "2026-03-03T12:43:15Z",
+      "t": 32
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_delete",
+      "object_guid": "-7497160395735063826",
+      "object_name": "",
+      "param": "rotation",
+      "frame": 300,
+      "time": "2026-03-03T12:43:15Z",
+      "t": 33
+    },
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "guid": "5298187135374861904",
+      "object_name": "Camera",
+      "time": "2026-03-03T12:45:40Z",
+      "frame": 0,
+      "details": {
+        "type_id": 5103,
+        "parent_guid": null,
+        "index": 0
+      },
+      "t": 34
+    },
+    {
+      "type": "selection",
+      "active_guid": "5298187135374861904",
+      "active_name": "Camera",
+      "active": "Camera",
+      "guids": [
+        "5298187135374861904"
+      ],
+      "names": [
+        "Camera"
+      ],
+      "objects": [
+        "Camera"
+      ],
+      "time": "2026-03-03T12:45:40Z",
+      "frame": 0,
+      "t": 35
+    },
+    {
+      "type": "ui_command",
+      "action": "create_object",
+      "guid": "6264918369697068461",
+      "object_name": "Null",
+      "time": "2026-03-03T12:45:45Z",
+      "frame": 0,
+      "details": {
+        "type_id": 5140,
+        "parent_guid": null,
+        "index": 0
+      },
+      "t": 36
+    },
+    {
+      "type": "ui_command",
+      "action": "reparent_object",
+      "guid": "5298187135374861904",
+      "object_name": "Camera",
+      "time": "2026-03-03T12:45:45Z",
+      "frame": 0,
+      "details": {
+        "old_parent_guid": null,
+        "new_parent_guid": "6264918369697068461"
+      },
+      "t": 37
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        360.0,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:02Z",
+      "frame": 0,
+      "t": 38
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_add",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "frame": 0,
+      "time": "2026-03-03T12:46:02Z",
+      "t": 39
+    },
+    {
+      "type": "keyframe",
+      "action": "keyframe_add",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "frame": 300,
+      "time": "2026-03-03T12:46:02Z",
+      "t": 40
+    },
+    {
+      "type": "selection",
+      "active_guid": "6264918369697068461",
+      "active_name": "Null",
+      "active": "Null",
+      "guids": [
+        "6264918369697068461"
+      ],
+      "names": [
+        "Null"
+      ],
+      "objects": [
+        "Null"
+      ],
+      "time": "2026-03-03T12:46:42Z",
+      "frame": 0,
+      "t": 41
+    },
+    {
+      "type": "time_change",
+      "old_frame": 0,
+      "new_frame": 90,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:45Z",
+      "t": 42
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        360.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        107.99995855801265,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:45Z",
+      "frame": 90,
+      "t": 43
+    },
+    {
+      "type": "time_change",
+      "old_frame": 90,
+      "new_frame": 0,
+      "play_state": "stopped",
+      "time": "2026-03-03T12:46:46Z",
+      "t": 44
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        107.99995855801265,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:46Z",
+      "frame": 0,
+      "t": 45
+    },
+    {
+      "type": "time_change",
+      "old_frame": 0,
+      "new_frame": 10,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:47Z",
+      "t": 46
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        12.000127258965833,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:47Z",
+      "frame": 10,
+      "t": 47
+    },
+    {
+      "type": "time_change",
+      "old_frame": 10,
+      "new_frame": 23,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:48Z",
+      "t": 48
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        12.000127258965833,
+        0.0,
+        0.0
+      ],
+      "new": [
+        27.60000719509477,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:48Z",
+      "frame": 23,
+      "t": 49
+    },
+    {
+      "type": "time_change",
+      "old_frame": 23,
+      "new_frame": 35,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:48Z",
+      "t": 50
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        27.60000719509477,
+        0.0,
+        0.0
+      ],
+      "new": [
+        42.00009921869553,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:48Z",
+      "frame": 35,
+      "t": 51
+    },
+    {
+      "type": "time_change",
+      "old_frame": 35,
+      "new_frame": 47,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:48Z",
+      "t": 52
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        42.00009921869553,
+        0.0,
+        0.0
+      ],
+      "new": [
+        56.400320901267506,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:48Z",
+      "frame": 47,
+      "t": 53
+    },
+    {
+      "type": "time_change",
+      "old_frame": 47,
+      "new_frame": 59,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:49Z",
+      "t": 54
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        56.400320901267506,
+        0.0,
+        0.0
+      ],
+      "new": [
+        70.80008369895604,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:49Z",
+      "frame": 59,
+      "t": 55
+    },
+    {
+      "type": "time_change",
+      "old_frame": 59,
+      "new_frame": 71,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:49Z",
+      "t": 56
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        70.80008369895604,
+        0.0,
+        0.0
+      ],
+      "new": [
+        85.19960139992584,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:49Z",
+      "frame": 71,
+      "t": 57
+    },
+    {
+      "type": "time_change",
+      "old_frame": 71,
+      "new_frame": 83,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:50Z",
+      "t": 58
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        85.19960139992584,
+        0.0,
+        0.0
+      ],
+      "new": [
+        99.6000323495786,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:50Z",
+      "frame": 83,
+      "t": 59
+    },
+    {
+      "type": "time_change",
+      "old_frame": 83,
+      "new_frame": 4,
+      "play_state": "stopped",
+      "time": "2026-03-03T12:46:50Z",
+      "t": 60
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        99.6000323495786,
+        0.0,
+        0.0
+      ],
+      "new": [
+        4.799935676970889,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:50Z",
+      "frame": 4,
+      "t": 61
+    },
+    {
+      "type": "time_change",
+      "old_frame": 4,
+      "new_frame": 16,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:50Z",
+      "t": 62
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        4.799935676970889,
+        0.0,
+        0.0
+      ],
+      "new": [
+        19.199850428462298,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:50Z",
+      "frame": 16,
+      "t": 63
+    },
+    {
+      "type": "time_change",
+      "old_frame": 16,
+      "new_frame": 28,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:51Z",
+      "t": 64
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        19.199850428462298,
+        0.0,
+        0.0
+      ],
+      "new": [
+        33.599806056877604,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:51Z",
+      "frame": 28,
+      "t": 65
+    },
+    {
+      "type": "time_change",
+      "old_frame": 28,
+      "new_frame": 40,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:51Z",
+      "t": 66
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        33.599806056877604,
+        0.0,
+        0.0
+      ],
+      "new": [
+        47.999663135071955,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:51Z",
+      "frame": 40,
+      "t": 67
+    },
+    {
+      "type": "time_change",
+      "old_frame": 40,
+      "new_frame": 53,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:52Z",
+      "t": 68
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        47.999663135071955,
+        0.0,
+        0.0
+      ],
+      "new": [
+        63.60032426033305,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:52Z",
+      "frame": 53,
+      "t": 69
+    },
+    {
+      "type": "time_change",
+      "old_frame": 53,
+      "new_frame": 65,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:52Z",
+      "t": 70
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        63.60032426033305,
+        0.0,
+        0.0
+      ],
+      "new": [
+        77.99986010107526,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:52Z",
+      "frame": 65,
+      "t": 71
+    },
+    {
+      "type": "time_change",
+      "old_frame": 65,
+      "new_frame": 77,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:53Z",
+      "t": 72
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        77.99986010107526,
+        0.0,
+        0.0
+      ],
+      "new": [
+        92.39979834942339,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:53Z",
+      "frame": 77,
+      "t": 73
+    },
+    {
+      "type": "time_change",
+      "old_frame": 77,
+      "new_frame": 90,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:53Z",
+      "t": 74
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        92.39979834942339,
+        0.0,
+        0.0
+      ],
+      "new": [
+        107.99995855801265,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:53Z",
+      "frame": 90,
+      "t": 75
+    },
+    {
+      "type": "time_change",
+      "old_frame": 90,
+      "new_frame": 10,
+      "play_state": "stopped",
+      "time": "2026-03-03T12:46:53Z",
+      "t": 76
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        107.99995855801265,
+        0.0,
+        0.0
+      ],
+      "new": [
+        12.000127258965833,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:53Z",
+      "frame": 10,
+      "t": 77
+    },
+    {
+      "type": "time_change",
+      "old_frame": 10,
+      "new_frame": 22,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:54Z",
+      "t": 78
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        12.000127258965833,
+        0.0,
+        0.0
+      ],
+      "new": [
+        26.40011384153081,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:54Z",
+      "frame": 22,
+      "t": 79
+    },
+    {
+      "type": "time_change",
+      "old_frame": 22,
+      "new_frame": 34,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:54Z",
+      "t": 80
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        26.40011384153081,
+        0.0,
+        0.0
+      ],
+      "new": [
+        40.80028254841458,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:54Z",
+      "frame": 34,
+      "t": 81
+    },
+    {
+      "type": "time_change",
+      "old_frame": 34,
+      "new_frame": 45,
+      "play_state": "playing",
+      "time": "2026-03-03T12:46:55Z",
+      "t": 82
+    },
+    {
+      "type": "param",
+      "object_guid": "6264918369697068461",
+      "object_name": "Null",
+      "param": "position",
+      "old": [
+        40.80028254841458,
+        0.0,
+        0.0
+      ],
+      "new": [
+        54.00021180353071,
+        0.0,
+        0.0
+      ],
+      "time": "2026-03-03T12:46:55Z",
+      "frame": 45,
+      "t": 83
+    },
+    {
+      "type": "selection",
+      "active_guid": "5298187135374861904",
+      "active_name": "Camera",
+      "active": "Camera",
+      "guids": [
+        "5298187135374861904"
+      ],
+      "names": [
+        "Camera"
+      ],
+      "objects": [
+        "Camera"
+      ],
+      "time": "2026-03-03T12:46:56Z",
+      "frame": 45,
+      "t": 84
+    },
+    {
+      "type": "selection",
+      "active_guid": null,
+      "active_name": null,
+      "active": null,
+      "guids": [],
+      "names": [],
+      "objects": [],
+      "time": "2026-03-03T12:57:58Z",
+      "frame": 45,
+      "t": 85
+    }
+  ]
+}
