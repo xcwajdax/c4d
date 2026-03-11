@@ -2,9 +2,7 @@
 
 All notable changes to this project (C4D plugin, UI logging, Cursor integration) are documented in this file.
 
-Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
-
----
+Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). For the ML data-generation plan, see `ROADMAP.md`.
 
 ## [0.2.0] – 2026-03-03
 
